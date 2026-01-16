@@ -1,0 +1,347 @@
+/**
+ * BB Toolbox Admin Styles
+ */
+
+/* General Styles */
+.bb-toolbox-wrap {
+    max-width: 1200px;
+}
+
+.bb-toolbox-wrap h1 {
+    margin-bottom: 20px;
+}
+
+/* Dashboard */
+.bb-toolbox-dashboard {
+    display: grid;
+    gap: 20px;
+}
+
+/* Cards */
+.bb-toolbox-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.bb-toolbox-card h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.bb-toolbox-welcome {
+    background: linear-gradient(135deg, #2271b1 0%, #135e96 100%);
+    color: #fff;
+    border: none;
+}
+
+.bb-toolbox-welcome h2 {
+    color: #fff;
+    border-bottom-color: rgba(255, 255, 255, 0.2);
+}
+
+.bb-toolbox-welcome p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 14px;
+}
+
+/* Status indicators */
+.bb-toolbox-status-yes {
+    color: #00a32a;
+    font-weight: 500;
+}
+
+.bb-toolbox-status-no {
+    color: #d63638;
+    font-weight: 500;
+}
+
+/* Badges */
+.bb-toolbox-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.bb-toolbox-badge-success {
+    background: #d4edda;
+    color: #155724;
+}
+
+.bb-toolbox-badge-warning {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.bb-toolbox-badge-info {
+    background: #cce5ff;
+    color: #004085;
+}
+
+.bb-toolbox-badge-muted {
+    background: #e9ecef;
+    color: #6c757d;
+}
+
+/* Manage link */
+.bb-toolbox-manage-link {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+/* License Page */
+.bb-toolbox-intro {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f0f6fc;
+    border-left: 4px solid #2271b1;
+    border-radius: 0 4px 4px 0;
+}
+
+.bb-toolbox-intro p {
+    margin: 0;
+    color: #1d2327;
+}
+
+/* License Cards */
+.bb-toolbox-licenses {
+    display: grid;
+    gap: 20px;
+}
+
+.bb-toolbox-license-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.bb-toolbox-license-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 20px;
+    background: #f6f7f7;
+    border-bottom: 1px solid #c3c4c7;
+}
+
+.bb-toolbox-license-header .dashicons {
+    font-size: 24px;
+    width: 24px;
+    height: 24px;
+    color: #2271b1;
+}
+
+.bb-toolbox-license-header h3 {
+    margin: 0;
+    flex: 1;
+    font-size: 16px;
+}
+
+.bb-toolbox-license-body {
+    padding: 20px;
+}
+
+/* Plugin Info */
+.bb-toolbox-plugin-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.bb-toolbox-info-item {
+    font-size: 13px;
+}
+
+.bb-toolbox-info-item strong {
+    margin-right: 5px;
+}
+
+.bb-toolbox-info-item code {
+    background: #f0f0f1;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+/* License Form */
+.bb-toolbox-license-form {
+    margin: 0;
+}
+
+.bb-toolbox-form-row {
+    margin-bottom: 15px;
+}
+
+.bb-toolbox-form-row label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.bb-toolbox-input-group {
+    display: flex;
+    gap: 5px;
+}
+
+.bb-toolbox-license-input {
+    flex: 1;
+    max-width: 500px;
+}
+
+.bb-toolbox-toggle-visibility {
+    padding: 0 10px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bb-toolbox-toggle-visibility .dashicons {
+    margin: 0;
+}
+
+/* Form Actions */
+.bb-toolbox-form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.bb-toolbox-delete-btn {
+    color: #d63638 !important;
+    border-color: #d63638 !important;
+}
+
+.bb-toolbox-delete-btn:hover {
+    background: #d63638 !important;
+    color: #fff !important;
+}
+
+.bb-toolbox-docs-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.bb-toolbox-docs-btn .dashicons {
+    font-size: 14px;
+    width: 14px;
+    height: 14px;
+}
+
+/* Help Section */
+.bb-toolbox-help-section {
+    margin-top: 30px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+}
+
+.bb-toolbox-help-section h2 {
+    margin-top: 0;
+}
+
+.bb-toolbox-help-section h3 {
+    margin-top: 20px;
+}
+
+.bb-toolbox-help-section ol,
+.bb-toolbox-help-section ul {
+    margin-left: 20px;
+}
+
+.bb-toolbox-help-section li {
+    margin-bottom: 8px;
+}
+
+/* Table Styles */
+.bb-toolbox-card table .dashicons {
+    color: #2271b1;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+/* Loading States */
+.bb-toolbox-saving {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.bb-toolbox-save-btn.is-busy {
+    position: relative;
+    padding-right: 30px;
+}
+
+.bb-toolbox-save-btn.is-busy::after {
+    content: "";
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 14px;
+    height: 14px;
+    border: 2px solid #fff;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: bb-toolbox-spin 0.8s linear infinite;
+}
+
+@keyframes bb-toolbox-spin {
+    to {
+        transform: translateY(-50%) rotate(360deg);
+    }
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .bb-toolbox-plugin-info {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .bb-toolbox-form-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .bb-toolbox-input-group {
+        flex-direction: column;
+    }
+
+    .bb-toolbox-license-input {
+        max-width: 100%;
+    }
+}
+
+/* Notices */
+.bb-toolbox-inline-notice {
+    margin: 10px 0;
+    padding: 10px 15px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.bb-toolbox-inline-notice-success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.bb-toolbox-inline-notice-error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
